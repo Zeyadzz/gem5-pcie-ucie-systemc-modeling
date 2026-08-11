@@ -270,12 +270,3 @@ This project was developed as part of academic work in computer architecture and
 
 The standalone repository presents the gem5/SystemC portion as a focused portfolio project covering **accelerator modeling, TLM integration, and PCIe/UCIe architectural evaluation**.
 
----
-
-## Author
-
-**Zeyad Rashed**
-
-Digital IC Design • ASIC • RTL • Verification • Computer Architecture
-
-[GitHub](https://github.com/Zeyadzz) • [LinkedIn](https://www.linkedin.com/in/zeyad-rashed-59a1071b0/)
